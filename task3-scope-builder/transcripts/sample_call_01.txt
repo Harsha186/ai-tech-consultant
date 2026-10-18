@@ -1,0 +1,24 @@
+Meeting Date: October 18, 2026
+Client: Apex Healthcare Directory (represented by Sarah Jenkins, CEO)
+Consultant: Harsha Vardhan (AI Solutions Consultant)
+
+Transcript:
+Sarah: Thanks for taking the call, Harsha. We currently run a regional provider directory on Brilliant Directories with about 4,500 active doctors and therapists. We have three main bottlenecks we need to solve in Q4.
+
+Harsha: Great to meet you, Sarah. Let's walk through each bottleneck in detail.
+
+Sarah: First, member onboarding. Right now, healthcare providers register manually, and our staff has to verify medical license numbers against the state registry and upload proof of malpractice insurance by hand. We need an automated verification step or custom registration flow with file uploads where doctors can upload their credentials, and our internal admin gets an approval queue.
+
+Harsha: Understood. Does your directory currently use the standard Brilliant Directories member signup forms?
+
+Sarah: Yes, the 3-step signup wizard. Second, we get a ton of patient questions asking how to connect with doctors or asking if the doctor accepts their specific insurance network (like Aetna, BlueCross). We want an AI-assisted search assistant on our directory homepage where patients can type in natural language, say 'pediatrician near Austin who takes BlueCross', and get matched directly.
+
+Harsha: That can integrate cleanly with the directory search REST APIs. What is the third bottleneck?
+
+Sarah: Third is payment workflows. We want to introduce a paid 'VIP Telehealth' badge for $49/month. We need Stripe billing with recurring automated subscriptions, webhook synchronization so if a doctor cancels in Stripe, their directory listing badge automatically revokes, and automated email receipts sent through our domain webmail.
+
+Harsha: What is your target timeline and budget expectation for this implementation?
+
+Sarah: We want to launch the VIP badge and the custom onboarding within 4 weeks. The AI search assistant can be Phase 2, ideally delivered within 6 to 8 weeks. Our total allocated budget for this initiative is between $10,000 and $15,000.
+
+Harsha: Perfect. I'll synthesize our technical architecture, cross-reference our platform constraints, and send over a formal Statement of Work (SOW).

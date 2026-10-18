@@ -1,0 +1,19 @@
+# Dependencies & Package Managers
+node_modules/
+package-lock.json
+
+# Python Virtual Environments & Caches
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Environment Secrets
+.env
+
+# Vector Store local indexes
+*.sqlite
+*.sqlite3
+chroma_db/
+data/*.sqlite

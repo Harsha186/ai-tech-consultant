@@ -1,0 +1,2191 @@
+{
+  "metrics": {
+    "totalProcessed": 50,
+    "humanReviewRequired": 50,
+    "autonomousApproved": 0,
+    "sourcesCitedCount": 50,
+    "policyEnforcedCount": 19,
+    "categoryBreakdown": {
+      "how_to": {
+        "total": 12,
+        "humanReview": 12
+      },
+      "troubleshooting": {
+        "total": 10,
+        "humanReview": 10
+      },
+      "refund_cancellation": {
+        "total": 6,
+        "humanReview": 6
+      },
+      "complaint": {
+        "total": 6,
+        "humanReview": 6
+      },
+      "project_request": {
+        "total": 6,
+        "humanReview": 6
+      },
+      "quote_request": {
+        "total": 5,
+        "humanReview": 5
+      },
+      "follow_up": {
+        "total": 5,
+        "humanReview": 5
+      }
+    }
+  },
+  "results": [
+    {
+      "emailId": "EM-001",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Updating site primary logo\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How to Override and Edit Default CSS stylesheets",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Toolbox » Sidebar Manager",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673365-toolbox-sidebar-manager",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-002",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Connecting custom domain\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I host a Wordpress site on Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000614045-can-i-host-a-wordpress-site-on-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-003",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Setting up email accounts\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How To Access Webmail Through the Admin Area",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559800-how-to-access-webmail-through-the-admin-area",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-004",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Enabling member reviews\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I host a Wordpress site on Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000614045-can-i-host-a-wordpress-site-on-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Email Forwarders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-005",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Exporting member data\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How To Import Members Via CSV File",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Emails » Forms Inbox",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673655-emails-forms-inbox",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-006",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Modifying homepage banner text\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How to Override and Edit Default CSS stylesheets",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Toolbox » Sidebar Manager",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673365-toolbox-sidebar-manager",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-007",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Adding custom fields to signup\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Mandatory Fields For Member Imports",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Predictive Keyword Search",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-008",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Configuring reCAPTCHA v3\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How To Access Webmail Through the Admin Area",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559800-how-to-access-webmail-through-the-admin-area",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Email Forwarders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-009",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Editing email template footer\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Email Forwarders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How to Override and Edit Default CSS stylesheets",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Emails » Forms Inbox",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673655-emails-forms-inbox",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-010",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Sidebar banner ads\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Toolbox » Sidebar Manager",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673365-toolbox-sidebar-manager",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Predictive Keyword Search",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-011",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Setting default country code\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How Search Result Ordering and Distance Sorting Work",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000662041-how-search-result-ordering-and-distance-sorting-work",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Mandatory Fields For Member Imports",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-012",
+      "category": "how_to",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Changing font styling\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How to Override and Edit Default CSS stylesheets",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Toolbox » Sidebar Manager",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673365-toolbox-sidebar-manager",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Predictive Keyword Search",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-013",
+      "category": "troubleshooting",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Stripe webhook failing\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How Do I Cancel Payment Subscriptions - Orders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Finance » Payment Settings - Setting Up A Payment Gateway",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-014",
+      "category": "troubleshooting",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Google Maps showing dev error\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-015",
+      "category": "troubleshooting",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Verification emails not arriving\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Email Forwarders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-016",
+      "category": "troubleshooting",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Member search returning 0 results\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How Search Result Ordering and Distance Sorting Work",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000662041-how-search-result-ordering-and-distance-sorting-work",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Mandatory Fields For Member Imports",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-017",
+      "category": "troubleshooting",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"SSL certificate expired\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "SSL / HTTPS FAQ",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000665570-ssl-https-faq",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Email Forwarders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-018",
+      "category": "troubleshooting",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Photo upload fails with 413 error\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-019",
+      "category": "troubleshooting",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"CSS formatting broken on mobile\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Toolbox » Sidebar Manager",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673365-toolbox-sidebar-manager",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How to Override and Edit Default CSS stylesheets",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Predictive Keyword Search",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-020",
+      "category": "troubleshooting",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"CSV import stuck at 0%\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "What Does Each Ticket Status Mean",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How To Import Members Via CSV File",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-021",
+      "category": "troubleshooting",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Claim listing button missing\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Mandatory Fields For Member Imports",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-022",
+      "category": "troubleshooting",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Members cannot reset password\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How To Access Webmail Through the Admin Area",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559800-how-to-access-webmail-through-the-admin-area",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-023",
+      "category": "refund_cancellation",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Double charged for monthly plan\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How Do I Cancel Payment Subscriptions - Orders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-024",
+      "category": "refund_cancellation",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Cancel account and refund annual fee\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How Do I Cancel Payment Subscriptions - Orders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-025",
+      "category": "refund_cancellation",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Cancel add-on renewal\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How Do I Cancel Payment Subscriptions - Orders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-026",
+      "category": "refund_cancellation",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Dispute charge on credit card\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How Do I Cancel Payment Subscriptions - Orders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Emails » Forms Inbox",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673655-emails-forms-inbox",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-027",
+      "category": "refund_cancellation",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Downgrade plan to Free tier\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Finance » Payment Settings - Setting Up A Payment Gateway",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How Do I Cancel Payment Subscriptions - Orders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-028",
+      "category": "refund_cancellation",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Refund request due to downtime\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Finance » Payment Settings - Setting Up A Payment Gateway",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-029",
+      "category": "complaint",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Unacceptable support delay\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "What Does Each Ticket Status Mean",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How Do I Cancel Payment Subscriptions - Orders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-030",
+      "category": "complaint",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"New update broke our custom forms\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Mandatory Fields For Member Imports",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What Does Each Ticket Status Mean",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-031",
+      "category": "complaint",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Repeated spam inquiries\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Email Forwarders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Emails » Forms Inbox",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673655-emails-forms-inbox",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-032",
+      "category": "complaint",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Sales promised feature that doesn't exist\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Finance » Payment Settings - Setting Up A Payment Gateway",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "SSL / HTTPS FAQ",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000665570-ssl-https-faq",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-033",
+      "category": "complaint",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Site speed has degraded significantly\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "How to Override and Edit Default CSS stylesheets",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What Does Each Ticket Status Mean",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-034",
+      "category": "complaint",
+      "riskLevel": "high",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Billing issue recurring every month\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Email Forwarders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-035",
+      "category": "project_request",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Custom mobile app integration\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I host a Wordpress site on Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000614045-can-i-host-a-wordpress-site-on-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-036",
+      "category": "project_request",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"HubSpot two-way contact sync\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-037",
+      "category": "project_request",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Full custom directory redesign\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Predictive Keyword Search",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-038",
+      "category": "project_request",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Custom multi-tier review workflow\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Don't Activate All Of The Post Types Prior To the Website Launch",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000636428-don-t-activate-all-of-the-post-types-prior-to-the-website-launch",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Settings » General Settings » Social Media Tab",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-039",
+      "category": "project_request",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Migration from WordPress directory\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Don't Activate All Of The Post Types Prior To the Website Launch",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000636428-don-t-activate-all-of-the-post-types-prior-to-the-website-launch",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How Search Result Ordering and Distance Sorting Work",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000662041-how-search-result-ordering-and-distance-sorting-work",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-040",
+      "category": "project_request",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"SSO with Okta\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-041",
+      "category": "quote_request",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Estimate for custom SMS notifications\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Can I Send A Mass Email Campaign Using Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Emails » Forms Inbox",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673655-emails-forms-inbox",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-042",
+      "category": "quote_request",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Cost for 50,000 member data import\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Mandatory Fields For Member Imports",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How To Import Members Via CSV File",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-043",
+      "category": "quote_request",
+      "riskLevel": "medium",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Custom payment gateway pricing\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Finance » Payment Settings - Setting Up A Payment Gateway",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-044",
+      "category": "quote_request",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"VIP concierge setup package\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Predictive Keyword Search",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Toolbox » Sidebar Manager",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673365-toolbox-sidebar-manager",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-045",
+      "category": "quote_request",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Monthly retainer for maintenance\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Where To Get Help & Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What Does Each Ticket Status Mean",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-046",
+      "category": "follow_up",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Status of ticket #5021\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "What Does Each Ticket Status Mean",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "How Do I Cancel Payment Subscriptions - Orders",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-047",
+      "category": "follow_up",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Following up on quote for CRM integration\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Finance » Payment Settings - Setting Up A Payment Gateway",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-048",
+      "category": "follow_up",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Has our domain DNS verified?\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "What Does Each Ticket Status Mean",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Emails » Email Accounts",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Signing Up As A Member",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673889-signing-up-as-a-member",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Can I host a Wordpress site on Brilliant Directories?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000614045-can-i-host-a-wordpress-site-on-brilliant-directories-",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-049",
+      "category": "follow_up",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Checking progress on custom widget\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Member Profile Analytics",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Toolbox » Sidebar Manager",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673365-toolbox-sidebar-manager",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    },
+    {
+      "emailId": "EM-050",
+      "category": "follow_up",
+      "riskLevel": "low",
+      "draftReply": "Automated acknowledgment: We received your query regarding \"Update on bug report regarding search filters\". Our technical support team is reviewing it.",
+      "sources": [
+        {
+          "title": "Troubleshooting: Member Search Result Issues Overview",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Predictive Keyword Search",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "What Does Each Ticket Status Mean",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        },
+        {
+          "title": "Upgrades/Downgrades From Members Perspective",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+          "section": "Section 0",
+          "relevance_score": 0.9,
+          "screenshot_url": null,
+          "extracted_image_context": null
+        }
+      ],
+      "requiresHuman": true,
+      "consecutiveUnchangedCount": 0,
+      "autonomousEligible": false
+    }
+  ]
+}
