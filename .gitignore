@@ -1,0 +1,7 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+*.db
+*.sqlite3
+task1-knowledge-brain/data/
