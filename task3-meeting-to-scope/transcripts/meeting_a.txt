@@ -1,0 +1,5 @@
+[00:00] Consultant: Thanks for joining today, Sarah. Walk me through what you want to improve on your Brilliant Directories site.
+[00:18] Client (Sarah): Right now our search is basic keyword-only. We want faceted filters—by city, category, and verified status—on the search results page.
+[00:56] Client (Sarah): We also want an AI natural language search bar that understands queries like "find open vegan bakeries near Austin".
+[01:30] Client (Sarah): On mobile phones, our member cards look cramped and the filter sidebar pushes results way down. We need a clean mobile filter drawer.
+[02:05] Client (Sarah): We want to launch in 6 weeks, and our target budget is around $3,500.

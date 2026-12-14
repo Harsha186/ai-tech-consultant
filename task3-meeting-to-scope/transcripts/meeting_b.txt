@@ -1,0 +1,4 @@
+[00:00] Consultant: Hi Marcus, let's review the checkout and payment workflow changes you mentioned.
+[00:15] Client (Marcus): Members pay via Stripe right now, but we want a two-step custom checkout collecting Tax ID and billing address before payment.
+[00:48] Client (Marcus): We also need instant Twilio SMS confirmations whenever someone upgrades to a Gold plan.
+[01:20] Client (Marcus): Add PayPal Express Checkout alongside Stripe, and export daily paid invoices via CSV.

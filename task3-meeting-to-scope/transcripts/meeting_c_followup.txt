@@ -1,0 +1,4 @@
+[00:00] Consultant: Hey Sarah, following up on Meeting A. Any updates from your team?
+[00:16] Client (Sarah): Yes. First, we decided to DROP the AI natural language search bar for Phase 1 to save cost.
+[00:45] Client (Sarah): Keep the faceted filters for city, category, and verified status, AND add a brand-new requirement: logged-in users must be able to click "Save Search" and get weekly email alerts for new matching businesses.
+[01:28] Client (Sarah): Keep the mobile filter drawer, AND move the launch timeline up from 6 weeks to 3 weeks for our annual conference.

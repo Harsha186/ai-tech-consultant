@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Tech Consultant — Unified Workspace</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #0f172a; color: #f8fafc; }
+    header { background: #1e293b; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #334155; }
+    .tabs { display: flex; gap: 8px; padding: 12px 24px; background: #1e293b; }
+    .tab { padding: 10px 18px; border: none; border-radius: 6px; cursor: pointer; background: #334155; color: #e2e8f0; font-weight: 600; }
+    .tab.active { background: #3b82f6; color: white; }
+    .panel { display: none; padding: 24px; max-width: 1100px; margin: auto; }
+    .panel.active { display: block; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 18px; margin-bottom: 16px; }
+    textarea, input { width: 100%; box-sizing: border-box; background: #0f172a; color: #f8fafc; border: 1px solid #475569; border-radius: 6px; padding: 10px; margin-top: 6px; margin-bottom: 12px; }
+    button.primary { background: #3b82f6; color: white; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+    button.success { background: #10b981; color: white; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: 600; margin-left: 8px; }
+    pre { background: #020617; padding: 12px; border-radius: 6px; overflow-x: auto; white-space: pre-wrap; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>AI Tech Consultant — Multi-Service Platform</strong>
+    <span id="health-bar">Checking services...</span>
+  </header>
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('t1', this)">1. Knowledge Brain (:8001)</button>
+    <button class="tab" onclick="showTab('t2', this)">2. Inbox Agent (:8002)</button>
+    <button class="tab" onclick="showTab('t3', this)">3. Meeting to Scope (:8003)</button>
+  </div>
+
+  <div id="t1" class="panel active">
+    <div class="card">
+      <h3>Ask the Product Knowledge Brain</h3>
+      <textarea id="kb-q" rows="3">How do I import members via CSV file in Brilliant Directories?</textarea>
+      <button class="primary" onclick="askKB()">Query Knowledge Brain</button>
+    </div>
+    <div class="card" id="kb-out"><pre>Response will appear here...</pre></div>
+  </div>
+
+  <div id="t2" class="panel">
+    <div class="card">
+      <h3>Process Customer Email</h3>
+      <input id="em-sub" value="How to import members via CSV file?" />
+      <textarea id="em-body" rows="3">Hi, how do I import 500 business listings via CSV without duplicate errors?</textarea>
+      <button class="primary" onclick="processEmail()">Generate Grounded Draft</button>
+      <button class="success" onclick="loadAutonomy()">View 20-Approval Autonomy Status</button>
+    </div>
+    <div class="card" id="em-out"><pre>Draft output & 20-approval autonomy status will appear here...</pre></div>
+  </div>
+
+  <div id="t3" class="panel">
+    <div class="card">
+      <h3>Meeting Transcript to Scope of Work</h3>
+      <input id="sc-proj" value="PROJ-UI-01" placeholder="Project ID" />
+      <input id="sc-label" value="Meeting A" placeholder="Meeting Label" />
+      <textarea id="sc-tx" rows="6">[00:18] Client (Sarah): We want faceted filters by city, category, and verified status on the search results page.
+[01:30] Client (Sarah): On mobile phones, we need a clean mobile filter drawer.
+[02:05] Client (Sarah): Launch in 6 weeks, target budget around $3,500.</textarea>
+      <button class="primary" onclick="runScope()">Run Scoping Pipeline</button>
+      <button class="success" id="approve-btn" style="display:none" onclick="approveScope()">Approve & Lock Baseline</button>
+    </div>
+    <div class="card" id="sc-out"><pre>Scope, feasibility citations, hours table, and diff report will appear here...</pre></div>
+  </div>
+
+  <script>
+    let lastRevId = null;
+    function showTab(id, btn) {
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      btn.classList.add('active');
+    }
+    async function checkHealth() {
+      const ports = [8001, 8002, 8003];
+      const res = await Promise.all(ports.map(async p => {
+        try { const r = await fetch(`http://localhost:${p}/health`); return r.ok ? `:${p} UP` : `:${p} ERR`; }
+        catch { return `:${p} DOWN`; }
+      }));
+      document.getElementById('health-bar').textContent = res.join(' | ');
+    }
+    async function askKB() {
+      const question = document.getElementById('kb-q').value;
+      document.getElementById('kb-out').innerHTML = '<pre>Querying...</pre>';
+      const r = await fetch('http://localhost:8001/query', {
+        method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({question})
+      });
+      document.getElementById('kb-out').innerHTML = `<pre>${JSON.stringify(await r.json(), null, 2)}</pre>`;
+    }
+    async function processEmail() {
+      const subject = document.getElementById('em-sub').value;
+      const body = document.getElementById('em-body').value;
+      document.getElementById('em-out').innerHTML = '<pre>Drafting...</pre>';
+      const r = await fetch('http://localhost:8002/emails/process', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({emailId: 'UI-' + Date.now(), sender: 'client@example.com', subject, body})
+      });
+      const data = await r.json();
+      document.getElementById('em-out').innerHTML = `
+        <button class="success" onclick="approveDraft(${data.id})">Approve Draft #${data.id} Unchanged</button>
+        <pre>${JSON.stringify(data, null, 2)}</pre>`;
+    }
+    async function approveDraft(id) {
+      const r = await fetch(`http://localhost:8002/drafts/${id}/review`, {
+        method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({action: 'approve'})
+      });
+      alert(JSON.stringify(await r.json()));
+    }
+    async function loadAutonomy() {
+      const r = await fetch('http://localhost:8002/autonomy');
+      document.getElementById('em-out').innerHTML = `<pre>${JSON.stringify(await r.json(), null, 2)}</pre>`;
+    }
+    async function runScope() {
+      document.getElementById('sc-out').innerHTML = '<pre>Running scoping pipeline + Task 1 feasibility check...</pre>';
+      const r = await fetch('http://localhost:8003/scope/process', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          project_id: document.getElementById('sc-proj').value,
+          meeting_label: document.getElementById('sc-label').value,
+          transcript_text: document.getElementById('sc-tx').value
+        })
+      });
+      const data = await r.json();
+      lastRevId = data.revision_id;
+      document.getElementById('approve-btn').style.display = 'inline-block';
+      document.getElementById('sc-out').innerHTML = `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+    }
+    async function approveScope() {
+      if (!lastRevId) return;
+      const r = await fetch(`http://localhost:8003/scope/revisions/${lastRevId}/approve`, {
+        method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({approved_by: 'Harsha'})
+      });
+      alert(JSON.stringify(await r.json()));
+    }
+    checkHealth();
+  </script>
+</body>
+</html>
